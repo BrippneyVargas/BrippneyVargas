@@ -7,7 +7,6 @@
 
 <hr/>
 
-<h3 align="center"> Aspiring Security/Ai Engineer </h3>
 
 <p align="center">
   <i>Passionate about AI. Obsessed with making it secure.</i>
